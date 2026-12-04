@@ -1,8 +1,8 @@
 # Tiny Checkers
 
 [![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![rank](https://make.fun/badge/stellamakefun/tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![reward](https://make.fun/badge/stellamakefun/tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/stellamakefun/tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/stellamakefun/tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
 A compact checkers engine for the make.fun tiny-checkers bounty. `main.py`
 (3,593 bytes, Python 3.13, standard library only) plays through the
